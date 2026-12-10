@@ -1,86 +1,26 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yashwardhanshelar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=yashwardhanshelar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=yashwardhanshelar&mode=dark&v=2026-11-11" width="100%" alt="Yashwardhan Shelar's code pet" />
+</picture></a>
+
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=yashwardhanshelar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=yashwardhanshelar&mode=dark&v=2026-11-11" width="100%" alt="About Yashwardhan Shelar: Product-minded developer" />
+</picture>
+
 <p align="center">
-  <img src="bannergit.png" width="100%" alt="Yashwardhan Shelar"/>
+  <img src="https://www.gitskins.com/api/section/stack?username=yashwardhanshelar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F367281682%3Fv%3D4" alt="yashwardhanshelar stack visual" />
 </p>
-# 👾 Yashwardhan Shelar
 
-<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=SOFTWARE+DEVELOPER;JAVA+%7C+FULL+STACK+%7C+AI%2FML;BUILDING+THE+FUTURE+ONE+COMMIT+AT+A+TIME](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=14\&duration=3000\&pause=1000\&color=00FF88\&center=true\&vCenter=true\&width=650\&lines=SOFTWARE+DEVELOPER;JAVA+%7C+FULL+STACK+%7C+AI%2FML;BUILDING+THE+FUTURE+ONE+COMMIT+AT+A+TIME)" /> </p>
+<a href="https://github.com/YashwardhanShelar/yashwardhanshelar"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=yashwardhanshelar&i=0&r=yashwardhanshelar&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=yashwardhanshelar&i=0&r=yashwardhanshelar&mode=dark&v=2026-11-11" width="49%" alt="yashwardhanshelar: My developer portfolio | Java • Full Stack • AI/ML" /></picture></a>
 
-<p align="center">   <img src="[https://github-readme-stats.vercel.app/api?username=yashwardhanshelar&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=yashwardhanshelar\&show_icons=true\&theme=github_dark\&hide_border=true)" height="150"/>   <img src="[https://github-readme-streak-stats.herokuapp.com/?user=yashwardhanshelar&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=yashwardhanshelar\&theme=github-dark-blue\&hide_border=true)" height="150"/> </p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=yashwardhanshelar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=yashwardhanshelar&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/yashwardhanshelar">GitHub</a>
 
-### > ABOUT ME
-
-```bash
-$ whoami
-
-Yashwardhan Shelar
-Computer Science Engineer | Developer
-
-$ cat interests.txt
-
-- Full Stack Development
-- Data Structures & Algorithms
-- Artificial Intelligence & Machine Learning
-- Backend Engineering
-- Problem Solving
-```
-
-🎓 B.Tech Computer Science Engineering — 2026
-
-💻 Interested in building scalable applications and intelligent systems.
-
-🚀 Currently strengthening my skills in Java, DSA, Spring Boot and AI/ML.
-
-🎯 Goal: Become a highly skilled Software Engineer.
-
----
-
-### > TECH STACK
-
-**Languages**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=java,cpp,c,js,python](https://skillicons.dev/icons?i=java,cpp,c,js,python)" /> \</p>
-
-**Development**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,vite,spring,mysql,hibernate](https://skillicons.dev/icons?i=html,css,react,vite,spring,mysql,hibernate)" /> \</p>
-
-**Tools & Platforms**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux](https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,linux)" /> \</p>
-
----
-
-### > CURRENTLY WORKING ON
-
-- Strengthening Data Structures & Algorithms.
-- Building backend applications using Java and Spring Boot.
-- Exploring Machine Learning and AI integration.
-- Developing full-stack projects.
-
----
-
-### > GITHUB STATISTICS
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yashwardhanshelar&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yashwardhanshelar\&layout=compact\&theme=github_dark\&hide_border=true)" height="165"/> \</p>
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=yashwardhanshelar&theme=matrix&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=yashwardhanshelar\&theme=matrix\&no-frame=true\&row=1\&column=6)" width="100%"/> \</p>
-
----
-
-### > CONNECT WITH ME
-
-\<p>
-\<a href="[https://github.com/yashwardhanshelar](https://github.com/yashwardhanshelar)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\</p>
-
----
-
-\<p align="center">   \<i>"First, solve the problem. Then, write the code."\</i> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=yashwardhanshelar&style=pixel&color=00ff88&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=yashwardhanshelar\&style=pixel\&color=00ff88\&label=PROFILE+VISITORS)"/> \</p>
-
-\<p align="center">   \<b>END OF TRANSMISSION\_\</b> \</p>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yashwardhanshelar">GitSkins</a></sub>
