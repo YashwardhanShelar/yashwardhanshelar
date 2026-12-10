@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="bannergit.png" width="100%" alt="Yashwardhan Shelar"/>
+</p>
 # 👾 Yashwardhan Shelar
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=650&lines=SOFTWARE+DEVELOPER;JAVA+%7C+FULL+STACK+%7C+AI%2FML;BUILDING+THE+FUTURE+ONE+COMMIT+AT+A+TIME](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=14\&duration=3000\&pause=1000\&color=00FF88\&center=true\&vCenter=true\&width=650\&lines=SOFTWARE+DEVELOPER;JAVA+%7C+FULL+STACK+%7C+AI%2FML;BUILDING+THE+FUTURE+ONE+COMMIT+AT+A+TIME)" /> \</p>
